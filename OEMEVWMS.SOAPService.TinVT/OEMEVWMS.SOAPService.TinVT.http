@@ -1,0 +1,6 @@
+@OEMEVWMS.SOAPService.TinVT_HostAddress = http://localhost:5193
+
+GET {{OEMEVWMS.SOAPService.TinVT_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

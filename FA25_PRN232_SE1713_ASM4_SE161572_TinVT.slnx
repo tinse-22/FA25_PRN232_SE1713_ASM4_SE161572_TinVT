@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="OEMEVWMS.Repositories.TinVT/OEMEVWMS.Repositories.TinVT.csproj" />
+  <Project Path="OEMEVWMS.Services.TinVT/OEMEVWMS.Services.TinVT.csproj" />
+  <Project Path="OEMEVWMS.SOAPlC.TinVT/OEMEVWMS.SOAPlC.TinVT.csproj" />
+  <Project Path="OEMEVWMS.SOAPService.TinVT/OEMEVWMS.SOAPService.TinVT.csproj" />
+  <Project Path="OEMEVWMS.SOAPUI.TinVT/OEMEVWMS.SOAPUI.TinVT.csproj" Id="50899e3d-4d69-4e31-ad86-881bc5acad99" />
+</Solution>
